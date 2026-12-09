@@ -1,4 +1,4 @@
-import { Clock, MapPin, Sofa, Tv, UtensilsCrossed } from "lucide-react";
+import { Clock, Sofa, Tv, UtensilsCrossed } from "lucide-react";
 import { Component as SpotlightHero } from "@/components/ui/minimalist-spotlight-hero-with-kinetic-typography";
 import { LayoutGrid } from "@/components/ui/layout-grid";
 import { Header } from "@/components/site/header";
@@ -27,31 +27,19 @@ function SectionHead({ k, title, id, text }: { k: string; title: string; id: str
 
 /* ---------- 1. Hero : composant Spotlight Hero ---------- */
 function Hero() {
+  // Hero tel que dans la démo du composant : fond sombre uni, texte centré, halo doré
   return (
-    <div id="top" className="relative isolate overflow-hidden">
-      {/* À REMPLACER : photo d'une vraie soirée match au Bunker */}
-      <img
-        src={PHOTOS.heroFans(960)}
-        srcSet={`${PHOTOS.heroFans(960)} 960w, ${PHOTOS.heroFans(1920)} 1920w`}
-        sizes="100vw" fetchPriority="high" decoding="async"
-        alt="Supporters debout devant un match diffusé sur grand écran, dans une salle aux lumières tamisées"
-        className="absolute inset-0 -z-20 size-full object-cover object-[58%_40%]"
-      />
-      <div aria-hidden="true" className="absolute inset-0 -z-20 bg-[linear-gradient(180deg,rgba(13,14,15,.7)_0%,rgba(13,14,15,.45)_40%,rgba(13,14,15,.8)_75%,#0d0e0f_100%)]" />
+    <div id="top">
       <SpotlightHero
-        eyebrow="Soirées match · Cocody Angré"
-        headline="Vivez le match en grand."
+        eyebrow="Soirées match · Cocody Angré · Carrefour Golgotha"
+        headline="Vivez le match en grand au Bunker"
         subheadline="Grand écran, grillades, plats ivoiriens et cocktails maison dans une ambiance lounge, au restaurant du Bunker Fitness & Spa."
         primaryCtaLabel="Réserver sur WhatsApp"
         secondaryCtaLabel="Voir le menu"
         onPrimaryClick={openWhatsApp}
         onSecondaryClick={() => goTo("menu")}
-        className="min-h-svh bg-transparent pb-28 pt-32 [&_h1]:font-display [&_h1]:text-[clamp(64px,18vw,150px)] [&_h1]:font-extrabold [&_h1]:uppercase [&_h1]:leading-[.86] [&_h1]:tracking-normal [&_h1_span:nth-child(n+4)]:text-primary [&_p]:text-[#e4ddd1] [&_button]:h-[52px] [&_button]:text-base [&_button]:font-bold"
+        className="min-h-svh pt-28"
       />
-      <p className="absolute inset-x-0 bottom-6 pl-5 pr-24 text-left text-sm text-muted-foreground sm:px-5 sm:text-center">
-        <MapPin className="mr-1.5 inline size-4 text-pitch" aria-hidden="true" />
-        <strong className="text-foreground">Carrefour Golgotha</strong>, face à la station Petro Ivoire
-      </p>
     </div>
   );
 }
@@ -187,9 +175,10 @@ function Gallery() {
         <SectionHead id="gal-title" k="Galerie" title="L'ambiance du Bunker"
           text="Touchez une photo pour l'agrandir, puis touchez à côté pour la fermer." />
       </div>
-      <div className="h-[1500px] md:h-[820px]">
-        {/* À REMPLACER : 6 vraies photos du restaurant dans PHOTOS (src/data/bunker.ts) */}
-        <LayoutGrid cards={GALLERY} className="max-w-[1200px] px-5 py-0 md:px-10" />
+      {/* Galerie telle que dans la démo du composant : grandes cartes arrondies, agrandissement au centre */}
+      {/* À REMPLACER : 6 vraies photos du restaurant dans PHOTOS (src/data/bunker.ts) */}
+      <div className="h-[1500px] w-full md:h-[1000px]">
+        <LayoutGrid cards={GALLERY} />
       </div>
     </section>
   );
