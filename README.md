@@ -6,7 +6,7 @@ Vite + React 19 + TypeScript + Tailwind CSS v4 + structure shadcn/ui.
 ```bash
 pnpm install     # installer les dépendances
 pnpm dev         # lancer en local : http://localhost:5173
-pnpm build       # compiler le site dans dist/ (à mettre en ligne)
+pnpm build       # compiler le site : dist/index.html, un seul fichier autonome
 ```
 
 ## Où modifier quoi
