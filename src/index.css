@@ -47,7 +47,7 @@
 @layer base {
   * { @apply border-border; }
   html { scroll-behavior: smooth; scroll-padding-top: 80px; }
-  body { @apply bg-background text-foreground font-sans antialiased; font-size: 17px; line-height: 1.6; }
+  body { @apply bg-background text-foreground font-sans antialiased; font-size: 17px; line-height: 1.6; overflow-x: clip; }
   :focus-visible { outline: 3px solid hsl(var(--ring)); outline-offset: 3px; }
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }

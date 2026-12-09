@@ -31,11 +31,10 @@ function Hero() {
     <div id="top" className="relative isolate overflow-hidden">
       {/* À REMPLACER : photo d'une vraie soirée match au Bunker */}
       <img
-        src={PHOTOS.heroFans(960)}
-        srcSet={`${PHOTOS.heroFans(960)} 960w, ${PHOTOS.heroFans(1920)} 1920w`}
-        sizes="100vw" fetchPriority="high" decoding="async"
-        alt="Supporters debout devant un match diffusé sur grand écran, dans une salle aux lumières tamisées"
-        className="absolute inset-0 -z-20 size-full object-cover object-[58%_40%]"
+        src={PHOTOS.heroMatch}
+        fetchPriority="high" decoding="async"
+        alt="Stade illuminé par ses projecteurs, un soir de match"
+        className="absolute inset-0 -z-20 size-full object-cover object-center"
       />
       <div aria-hidden="true" className="absolute inset-0 -z-20 bg-[linear-gradient(180deg,rgba(13,14,15,.7)_0%,rgba(13,14,15,.45)_40%,rgba(13,14,15,.8)_75%,#0d0e0f_100%)]" />
       <SpotlightHero
@@ -166,16 +165,16 @@ const Caption = ({ title, text }: { title: string; text: string }) => (
 const warm = "[&_img]:[filter:grayscale(1)_sepia(.65)_saturate(1.3)_brightness(.85)]";
 
 const GALLERY = [
-  { id: 1, className: "md:col-span-2 [&_img]:object-[50%_60%]", thumbnail: PHOTOS.heroFans(960), alt: "Supporters qui célèbrent devant l'écran",
-    content: <Caption title="Soirs de match" text="Drapeaux, chants et grand écran : l'ambiance d'un stade, à table." /> },
+  { id: 1, className: "md:col-span-2 [&_img]:object-[50%_60%]", thumbnail: PHOTOS.heroMatch, alt: "Stade illuminé par ses projecteurs, de nuit",
+    content: <Caption title="Soirs de match" text="Grand écran, chants et grandes affiches : l'ambiance d'un stade, à table." /> },
   { id: 2, className: "col-span-1", thumbnail: PHOTOS.lounge, alt: "Coin lounge avec fauteuils et suspensions lumineuses",
     content: <Caption title="Coin lounge" text="Fauteuils, lumière douce : l'endroit pour finir la soirée." /> },
   { id: 4, className: "md:col-span-2 [&_img]:object-[50%_75%]", thumbnail: PHOTOS.grillAvocado, alt: "Assiette de viande grillée et avocat",
     content: <Caption title="Grillades" text="Viandes grillées minute, servies avec accompagnements maison." /> },
   { id: 3, className: "col-span-1 [&_img]:object-center", thumbnail: PHOTOS.attiekeThon, alt: "Attiéké accompagné de poisson",
     content: <Caption title="Saveurs d'ici" text="Attiéké, alloco, poisson braisé : la cuisine ivoirienne à l'honneur." /> },
-  { id: 5, className: `md:col-span-2 ${warm}`, thumbnail: PHOTOS.stadium, alt: "Stade illuminé par ses projecteurs, de nuit",
-    content: <Caption title="Grandes affiches" text="Ligue des champions, CAN : on ne rate aucun grand rendez-vous." /> },
+  { id: 5, className: "md:col-span-2", thumbnail: PHOTOS.cocktailEvening, alt: "Cocktail posé sur une table en bois, salle animée en arrière-plan",
+    content: <Caption title="Cocktails signature" text="Les créations du bar, pour fêter la victoire ou oublier la défaite." /> },
   { id: 6, className: `col-span-1 ${warm}`, thumbnail: PHOTOS.dj, alt: "Mains d'un DJ sur une platine",
     content: <Caption title="Soirées DJ" text="Le week-end, la musique prend le relais après le coup de sifflet." /> },
 ];
@@ -200,7 +199,7 @@ function Footer() {
   return (
     <footer id="infos" aria-labelledby="infos-title" className="border-t border-border bg-[#090a0b] pt-[88px]">
       <div className={wrap}>
-        <p aria-hidden="true" className="mb-12 font-display text-[clamp(64px,20vw,200px)] font-extrabold uppercase leading-[.82]">
+        <p aria-hidden="true" className="mb-12 font-display text-[clamp(44px,15vw,200px)] font-extrabold uppercase leading-[.86] break-words">
           Carrefour <span className="text-primary">Golgotha</span>
         </p>
         <h2 id="infos-title" className={`${kicker} mb-7`}>Infos pratiques</h2>

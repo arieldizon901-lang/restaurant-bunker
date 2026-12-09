@@ -18,7 +18,8 @@ const wm = (path: string, file: string, w: 500 | 960 | 1920 = 960) =>
 
 /** À REMPLACER : mettez ici les vraies photos du restaurant (ex. "/img/salle.jpg"). */
 export const PHOTOS = {
-  heroFans: (w: 960 | 1920) => wm("e/ed", "Black_Stars_%28Ghana_national_football_team%29_fans_watching_televised_match.jpg", w),
+  /** En-tête : stade illuminé (temporaire). À remplacer par une vraie soirée match au Bunker. */
+  heroMatch: wm("8/82", "Olympic_Stadium_%287724386874%29.jpg"),
   cocktailEvening: wm("f/fe", "Cafe_noah%27s%2C_Cocktail_am_Abend_%2810584430763%29.jpg"),
   lounge: wm("f/f7", "Hard_Days_Night_Hotel%2C_Lounge_Bar_2%2C_Liverpool_2009.jpg"),
   grillAvocado: wm("e/ee", "Dinner_plate_with_grilled_meat_avocado_and_red_wine.jpg"),
