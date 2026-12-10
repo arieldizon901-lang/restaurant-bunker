@@ -207,7 +207,7 @@ function Footer() {
           <div>
             <h3 className="mb-3.5 font-display text-2xl font-extrabold uppercase text-primary">Adresse</h3>
             <address className="not-italic">
-              Restaurant Bunker<br />Cocody Angré, Nouveau CHU<br />Carrefour Golgotha, face à la station Petro Ivoire<br />Abidjan, Côte d'Ivoire
+              Restaurant Bunker<br />Cocody Saint-Viateur, Nouveau CHU d'Angré<br />Carrefour Golgotha, face à la station Petro Ivoire<br />Abidjan, Côte d'Ivoire
             </address>
             <p className="mt-2.5 text-[15px] text-muted-foreground">Au sein du Bunker Fitness & Spa.</p>
             <div className="mt-5 flex flex-wrap gap-3">
