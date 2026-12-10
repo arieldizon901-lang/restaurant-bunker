@@ -8,8 +8,8 @@ export const WHATSAPP_URL =
   "https://wa.me/2250141808556?text=Bonjour%20Bunker%2C%20je%20souhaite%20r%C3%A9server%20une%20table";
 
 export const SOCIALS = {
-  tiktok: "https://www.tiktok.com/@bunkerfitness.abidjan",
-  instagram: "https://www.instagram.com/bunker_fitness_spa/",
+  tiktok: "https://www.tiktok.com/@bunker.restaurant",
+  instagram: "https://www.instagram.com/restaurantbunker.ci/",
 };
 
 /** Miniature Wikimedia Commons (photos temporaires, à remplacer). */
